@@ -1,0 +1,309 @@
+.body {
+    margin: 0px;
+    padding: 0px;
+    text-decoration: none;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.site-header {
+    height: 10vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid grey;
+    position: sticky;
+    top: 0;
+    left: 0;
+    background-color: white;
+}
+
+h2 {
+    font-size: 1.4vw;
+    margin-left: 15%;
+}
+
+.nav-containers {
+    width: 45%;
+    margin-left: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav_links {
+    color: grey;
+    font-size: 1.1vw;
+    text-decoration: none;
+}
+
+.theme-toggle {
+    padding: 1%;
+    background-color: transparent;
+    border-radius: 50px;
+    border: 1px solid grey;
+    font-size: 1vw;
+}
+
+#hero {
+    background-color: aliceblue;
+    height: 50vh;
+    display: flex;
+    align-items: center;
+}
+
+.hero_content {
+    height: 80%;
+    width: 35%;
+    padding-left: 15%;
+}
+
+.hero_content span {
+    font-size: 1.1vw;
+    font-weight: normal;
+    color: rgb(60,60,60);
+}
+
+.hero_content p {
+    font-size: 1.3vw;
+    margin-bottom: 15%;
+}
+
+h1 {
+    margin-bottom: 5%;
+    font-size: 2vw;
+}
+
+.btn {
+    border-radius: 50px;
+    padding: 3% 4%;
+    font-size: 1w;
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.btn--primary {
+    color: white;
+    background: linear-gradient(to top left, rgb(0, 255, 64), rgb(0, 47, 255));
+    border: none;
+    margin-right: 2%;
+}
+
+.btn--gosht {
+    border: 1px solid grey;
+}
+
+.hero_visual {
+    height: 80%;
+    width: 35%;
+    margin-left: 5%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero_visual div {
+    height: 65%;
+    width: 40%;
+    background: linear-gradient(to top left, rgb(34, 255, 0), rgb(255, 255, 255), rgb(0, 26, 255));
+    margin: 5%;
+    border-radius: 50%;
+}
+
+.hero_visual p {
+    background-color: rgb(51, 51, 51);
+    padding: 1%;
+    border-radius: 50px;
+    opacity: 0.5;
+    font-size: 1.1vw;
+}
+
+#about {
+    height: 40vh;
+    background-color: rgb(233, 233, 233);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+#about div {
+    height: 65%;
+}
+
+h3 {
+    margin-bottom: 7%;
+    font-size: 2.2vw;
+}
+
+#about div p {
+    font-size: 1.1vw;
+    opacity: 0.5;
+}
+
+#skills {
+    height: 40vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#skills-bas {
+    height: 80%;
+    width: 75%;
+    display: flex;
+    flex-direction: column;
+}
+
+#skills-bas h3 {
+    font-size: 2.2vw;
+    margin-bottom: 2.5%;
+}
+
+.skills-grid {
+    height: 70%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.card {
+    height: 95%;
+    width: 32%;
+    border-radius: 25px;
+    box-shadow: 0px 0px 10px 1px rgb(128, 128, 128);
+}
+
+.card h6 {
+    font-size: 1.4vw;
+    margin: 7% 0% 4% 7%;
+}
+
+.card p {
+    margin-left: 7%;
+    font-size: 1vw;
+    opacity: 0.5;
+}
+
+#project {
+    height: 70vh;
+    background-color: rgb(235,235,235);
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+#project-bas {
+    height: 90%;
+    width: 75%;
+    display: flex;
+    flex-direction: column;
+}
+
+#project-bas h3 {
+    margin-bottom: 2%;
+}
+
+#project-bas p {
+    opacity: 0.5;
+    font-size: 1vw;
+}
+
+.b {
+    background-color: rgb(106, 173, 250);
+    opacity: 0.2;
+    margin-top: 1%;
+    width: fit-content;
+    padding: 1%;
+    border-radius: 50px;
+    color: blue;
+}
+
+.projects-grid {
+    margin: 2% 0% 2% 0%;
+    height: 50%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.project-hidden {
+    display: none;
+}
+
+#project-bas button {
+    padding: 1%;
+    width: 15%;
+    border: none;
+}
+
+#contact {
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#contact-bas {
+    height: 90%;
+    width: 50%;
+}
+
+#contact-bas h3 {
+    margin: 1.5% 0%;
+}
+
+.contact-bas p {
+    opacity: 0.5%;
+    font-size: 1.1vw;
+    margin-bottom: 2%;
+}
+
+form {
+    width: 100%;
+    height: 75%;
+}
+
+label  {
+    font-size: 1.1vw;
+}
+
+.articleformUn {
+    width: 98%;
+    padding: 1% 1%;
+    margin-bottom: 2%;
+    border-radius: 10px;
+    border: 1px solid grey;
+    font-size: 1.3vw;
+}
+
+textarea {
+    height: 40%;
+    width: 98%;
+    padding: 2% 1%;
+    font-size: 1.3vw;
+    border-radius: 10px;
+    border: 1px solid grey;
+}
+
+#articleFormBoutton {
+    padding: 2% 2.5%;
+    background: linear-gradient(to top left, rgb(207, 198, 17), rgb(0, 106, 255));
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-size: 1.2vw;
+    margin-top: 2%;
+}
+
+.site-footer {
+    height: 10vh;
+    background: linear-gradient(to top left, rgb(207,198,17), rgb(0,106,255));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h4 {
+    color: rgb(255, 255, 255);
+    font-size: 2vw;
+}

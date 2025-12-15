@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header class="site-header">
+        <h2>MONPORTFOLIO</h2>
+        <nav class="nav-containers">
+            <a href="#hero" class="nav_links">Accueil</a>
+            <a href="#about" class="nav_links">A propos</a>
+            <a href="#skills" class="nav_links">Compétences</a>
+            <a href="#projet" class="nav_links">Projet</a>
+            <a href="#contact" class="nav_links">Contact</a>
+            <button class="theme-toggle">Mode sombre</button>
+        </nav>
+    </header>
+    <section id="hero" class="hero container">
+        <div class="hero_content">
+            <h1><span>BONJOUR, JE SUIS</span> <br />Nom de l'étudiant</h1>
+            <p>Développeur / Développeuse web débutant(e) par le HTML, le CSS et le JavaScipt. Ce portfolio présente mes premiers projets  et mon parcours.</p>
+            <button class="btn btn--primary">Voir mes projets</button>
+            <button class="btn btn--gosht">Me contacter</button>
+        </div>
+        <div class="hero_visual">
+            <div></div>
+            <p>Disponible pour un stage</p>
+        </div>
+    </section>
+    <section id="about" class="section section--light">
+        <div>
+            <h3>A propos</h3>
+            <p>
+                Je suis étudiant(e) en informatique et j'apprends les bases du développement web. <br/>
+                J'aime construire des interfaces simples, lisibles, et modernes. Ce portfolio est mon <br/>
+                premier projet complet en HTML / CSS / JavaScript
+            </p>
+        </div>
+    </section>
+    <section id="skills" class="section">
+        <div id="skills-bas">
+            <h3>Compétences</h3>
+            <div class="skills-grid">
+                <article class="card">
+                    <h6>HTML</h6>
+                    <p>
+                        Strucutre des pages, balises <br />
+                        sémantique, liens, images, listes, <br />
+                        formulaires...
+                    </p>
+                </article>
+                <article class="card">
+                    <h6>CSS</h6>
+                    <p>
+                        Mise en page responsive, couleurs, <br />
+                        typographie, flexbox, animations <br />
+                        simples.
+                    </p>
+                </article>
+                <article class="card">
+                    <h6>Javascipt</h6>
+                    <p>
+                        Manipulation du DOM, événements, <br />
+                        petites intractions pour vendre la page <br />
+                        interactive.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+    <section id="project" class="section section-alt">
+        <div id="project-bas">
+            <h3>Projet</h3>
+            <p>Voici quelques projets réalisés pendant mon appprentissage. Ils évoluentau fur et à <br> mesure que j'apprends de nouvelles techniques.</p>
+            <div class="projects-grid">
+                <article class="card project">
+                    <h6>Page de présentation</h6>
+                    <p>Une simple page d'introduction avec <br> une mise en page responsive.</p>
+                    <p class="b">HTML/CSS</p>
+                </article>
+                <article class="card project">
+                    <h6>Mini Landing page</h6>
+                    <p>Une page d'accueil pour un faux <br> produit, avec sections et boutons <br> d'appel à l'action.</p>
+                    <p class="b">HTML/CSS</p>
+                </article>
+                <article class="card project">
+                    <h6>portfolio (ce site)</h6>
+                    <p>Ce portfolio, développé en plusieurs <br> étapes : HTML, CSS puis JavaScript.</p>
+                    <p class="b">HTML/CSS/JS</p>
+                </article>
+                <article class="card projet project-hidden">
+                    <h6>HTML</h6>
+                    <p>
+                        Structure des pages, balises <br />
+                        sémentique, liens, image, listes, <br />
+                        formulaires...
+                    </p>
+                </article>
+            </div>
+            <button class="btn" data-action="show-more-project"> Voir plus de projets</button>
+        </div>
+    </section>
+    <section id="contact" class="section">
+        <div id="contact-bas">
+            <h3>Contact</h3>
+            <p>Vous pouvez me contacter pour un stage, un projet scolaire ou toute autre <br /> opportunité.</p>
+            <form>
+                <label for="Nom">Nom</label><br />
+                <input class="articleformUn" placeholder="Votre nom" type="text" /><br />
+                <label for="Adresse e-mail">Adresse e-mail</label><br />
+                <input class="articleformUn" placeholder="vous@example.com" type="email" /><br />
+                <label for="Message">Message</label><br />
+                <textarea placeholder="Votre message..."></textarea><br />
+                <button id="articleFormBoutton" type="submit">Envoyer </button>
+            </form>
+        </div>
+    </section>
+    <footer class="site-footer">
+        <h4> 2025 Nom de l'étudiant - Portfolio</h4>
+    </footer>
+</body>
+</html>
